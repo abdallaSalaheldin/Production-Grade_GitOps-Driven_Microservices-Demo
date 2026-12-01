@@ -37,7 +37,6 @@ jobs:
           echo "Detected services: $SERVICES"
           echo "services=$SERVICES" >> $GITHUB_OUTPUT
 
-
   # --------------------------------------------------
   # Job 2: Call reusable workflow (matrix per service)
   # --------------------------------------------------
